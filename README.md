@@ -1,8 +1,8 @@
 # The World — 4 December 2026 in One Image
 
-[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
-[![make.fun](https://make.fun/badge/humaedi-ahmad.svg)](https://make.fun/u/humaedi-ahmad)
-[![make.fun](https://make.fun/badge/bounties.svg)](https://make.fun)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Humaedi95/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Humaedi95/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 A make.fun bounty entry for "Sum up 4 December's world news in one image".
 A small deterministic Python program draws a 1024×1024 newspaper front page
